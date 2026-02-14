@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yoki Department — Streetwear & Tees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">YOKI<span>DEPT.</span></a>
+    <ul class="nav-links">
+      <li><a href="bootleg.html">Bootleg</a></li>
+      <li><a href="personal.html">Personal</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#" class="nav-custom" onclick="openCustomModal(event)">Custom Tee ✨</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-icon-btn" aria-label="Cart">🛒 <span class="cart-badge">0</span></button>
+      <a href="#contact" class="btn-nav">Order Now</a>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="bootleg.html">Bootleg</a>
+    <a href="personal.html">Personal</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+    <a href="#" onclick="openCustomModal(event)">Custom Tee ✨</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>YOKI DEPARTMENT</h1>
+      <p class="hero-sub">Wear the culture. Own the moment.</p>
+      <a href="#categories" class="btn-primary">Shop Now</a>
+    </div>
+  </header>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="section">
+    <h2 class="section-title">COLLECTIONS</h2>
+    <p class="section-subtitle">Pick your lane.</p>
+    <div class="category-grid">
+      <a href="bootleg.html" class="category-card">
+        <div class="category-img-wrap">
+          <img src="Bootleg shirts/581720515_122128899758964832_647839925314644828_n.jpg" alt="Bootleg Collection">
+          <div class="category-overlay"></div>
+        </div>
+        <div class="category-label">
+          <h3>BOOTLEG</h3>
+          <p>Pop culture remixed — 6 designs</p>
+          <span class="category-arrow">→</span>
+        </div>
+      </a>
+      <a href="personal.html" class="category-card">
+        <div class="category-img-wrap">
+          <img src="Personal collection/581807877_122128897568964832_5545908411370129214_n.jpg" alt="Personal Collection">
+          <div class="category-overlay"></div>
+        </div>
+        <div class="category-label">
+          <h3>PERSONAL COLLECTION</h3>
+          <p>Yoki originals — 4 designs</p>
+          <span class="category-arrow">→</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="about-content">
+      <h2 class="section-title">ABOUT YOKI</h2>
+      <p>Yoki Department is a streetwear label born from the culture — designed for those who move different. Every piece is made to stand out, built for comfort, and dropped in limited runs. Once it's gone, it's gone.</p>
+      <p>From bootleg remixes of your favorite shows to original in-house designs, we bring the heat every drop.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=61578944964066" target="_blank" class="btn-social">Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO -->
+  <section id="contact" class="section">
+    <h2 class="section-title">GET IN TOUCH</h2>
+    <p class="section-subtitle">Questions? Reach out anytime.</p>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <span class="contact-icon">📧</span>
+        <strong>Email</strong>
+        <a href="mailto:yokidept2025@gmail.com">yokidept2025@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">📱</span>
+        <strong>Phone / Viber</strong>
+        <a href="tel:09062623502">0906 262 3502 / 0961 086 5419</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">📘</span>
+        <strong>Facebook</strong>
+        <a href="https://www.facebook.com/profile.php?id=61578944964066" target="_blank">Yoki Department</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">YOKI<span>DEPT.</span></p>
+      <p>&copy; 2026 Yoki Department. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://www.facebook.com/profile.php?id=61578944964066" target="_blank">Facebook</a>
+        <a href="mailto:yokidept2025@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CUSTOM TEE MODAL -->
+  <div class="custom-modal-overlay" id="customOverlay" onclick="closeCustomModal()"></div>
+  <div class="custom-modal" id="customModal">
+    <button class="modal-close" onclick="closeCustomModal()">✕</button>
+    <div class="custom-modal-content">
+      <span class="custom-modal-icon">✨👕</span>
+      <h2>CUSTOM TEE ORDER</h2>
+      <p>Got your own design? Fill in the details below and tell us what you want — we'll hit you up with a quote!</p>
+      <form class="order-form custom-form" id="customForm">
+        <input type="hidden" name="access_key" value="1f861764-8b24-4d22-9865-c0311ca75ee0">
+        <input type="hidden" name="subject" value="🎨 Custom Tee Request!">
+        <input type="hidden" name="from_name" value="Yoki Department Website">
+        <input type="checkbox" name="botcheck" style="display:none">
+        <div class="form-row">
+          <div class="form-group"><label>Name</label><input type="text" name="name" placeholder="Juan Dela Cruz" required></div>
+          <div class="form-group"><label>Phone / Viber</label><input type="tel" name="phone" placeholder="0917 123 4567" required></div>
+        </div>
+        <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="your@email.com" required></div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Size</label>
+            <select name="size" required>
+              <option value="" disabled selected>Size</option>
+              <option>S</option><option>M</option><option>L</option><option>XL</option><option>2XL</option><option>3XL</option><option>4XL</option><option>5XL</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Quantity</label><input type="number" name="quantity" min="1" value="1" required></div>
+        </div>
+        <div class="form-group">
+          <label>Preferred Colors</label>
+          <input type="text" name="colors" placeholder="e.g. Black tee, white print" required>
+        </div>
+        <div class="form-group design-note-box">
+          <label>📎 Have a Design File?</label>
+          <p class="design-note">After submitting this form, send your design image to <a href="mailto:yokidept2025@gmail.com"><strong>yokidept2025@gmail.com</strong></a> or via our <a href="https://www.facebook.com/profile.php?id=61578944964066" target="_blank"><strong>Facebook page</strong></a>. Include your name so we can match it!</p>
+        </div>
+        <div class="form-group">
+          <label>Design Description / Notes</label>
+          <textarea name="description" placeholder="Describe your design idea, placement (front/back), any references..." rows="3" required></textarea>
+        </div>
+        <div class="form-status" id="customFormStatus"></div>
+        <button type="submit" class="btn-primary btn-submit" id="customSubmitBtn">Submit Custom Request</button>
+        <p class="form-note">We'll get back to you within 24 hours with a quote. 🙌</p>
+      </form>
+      <div class="custom-modal-alt">
+        <p>Or hit us up directly:</p>
+        <a href="https://www.facebook.com/profile.php?id=61578944964066" target="_blank" class="btn-facebook-alt">💬 Message Us on Facebook</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>🛒 YOUR CART</h3>
+      <button class="cart-close" id="cartCloseBtn">✕</button>
+    </div>
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty">Your cart is empty.</p>
+      <div id="cartItems"></div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-amount" id="cartTotal">₱0</span>
+      </div>
+      <button class="btn-primary btn-submit" id="cartCheckoutBtn" style="display:none;width:100%" onclick="cartCheckout()">Checkout</button>
+    </div>
+  </div>
+
+  <!-- ORDER MODAL -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="order-modal" id="orderModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h2>PLACE YOUR ORDER</h2>
+    <p class="modal-subtitle">Fill in your details and we'll confirm via text or email.</p>
+    <form class="order-form" id="orderForm">
+      <input type="hidden" name="access_key" value="1f861764-8b24-4d22-9865-c0311ca75ee0">
+      <input type="hidden" name="subject" value="🛒 New Yoki Department Order!">
+      <input type="hidden" name="from_name" value="Yoki Department Website">
+      <input type="hidden" name="cart_items" id="cartData" value="">
+      <input type="checkbox" name="botcheck" style="display:none">
+      <div class="form-row">
+        <div class="form-group"><label>Name</label><input type="text" name="name" placeholder="Juan Dela Cruz" required></div>
+        <div class="form-group"><label>Phone / Viber</label><input type="tel" name="phone" placeholder="0917 123 4567" required></div>
+      </div>
+      <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="your@email.com" required></div>
+      <div id="cartSummaryBlock" style="display:none"></div>
+      <div id="singleItemFields">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Design</label>
+          <select name="design" id="designSelect" required>
+            <option value="" disabled selected>Choose a design</option>
+            <optgroup label="🔥 Bootleg — ₱249">
+              <option data-price="249" value="End of the World Tee — Black">End of the World Tee — Black</option>
+              <option data-price="249" value="End of the World Tee — White">End of the World Tee — White</option>
+              <option data-price="249" value="One Piece Luffy Tee — Black">One Piece Luffy Tee — Black</option>
+              <option data-price="249" value="One Piece Luffy Tee — White">One Piece Luffy Tee — White</option>
+              <option data-price="249" value="Pink Pony Club Tee — Black">Pink Pony Club Tee — Black</option>
+              <option data-price="249" value="Pink Pony Club Tee — White">Pink Pony Club Tee — White</option>
+            </optgroup>
+            <optgroup label="💎 Personal — ₱299">
+              <option data-price="299" value="All-Seeing Eye Diamond Tee">All-Seeing Eye Diamond Tee</option>
+              <option data-price="299" value="Vandals Propaganda Tee — Back Print">Vandals Propaganda Tee — Back Print</option>
+              <option data-price="299" value="Vandals Propaganda Tee — Front Print">Vandals Propaganda Tee — Front Print</option>
+              <option data-price="299" value="Limitless Possibilities Tee">Limitless Possibilities Tee</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="form-group"><label>Size</label>
+          <select name="size" required>
+            <option value="" disabled selected>Size</option>
+            <option>S</option><option>M</option><option>L</option><option>XL</option><option>2XL</option><option>3XL</option><option>4XL</option><option>5XL</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Quantity</label><input type="number" name="quantity" id="qtyInput" min="1" value="1" required></div>
+        <div class="form-group"><label>Total</label><div class="total-display" id="totalDisplay" style="display:none">₱0</div></div>
+      </div>
+      </div>
+      <div class="form-group"><label>Delivery Address</label><textarea name="address" placeholder="Full address for delivery" rows="2" required></textarea></div>
+      <div class="form-group">
+        <label>Payment Method</label>
+        <select name="payment_method" id="paymentMethod" required>
+          <option value="" disabled selected>How would you like to pay?</option>
+          <option value="gcash">📱 GCash</option>
+          <option value="maya">📱 Maya</option>
+          <option value="bank">🏦 Bank Transfer (InstaPay)</option>
+        </select>
+      </div>
+      <div id="paymentInfo"></div>
+      <div class="form-group design-note-box" id="refGroup" style="display:none">
+        <label>📸 Payment Screenshot</label>
+        <p class="design-note">After placing your order, send your payment screenshot to <a href="mailto:yokidept2025@gmail.com"><strong>yokidept2025@gmail.com</strong></a> or via our <a href="https://www.facebook.com/profile.php?id=61578944964066" target="_blank"><strong>Facebook page</strong></a>. Include your name so we can match it!</p>
+      </div>
+      <div class="form-group"><label>Notes <span class="optional">(optional)</span></label><textarea name="notes" placeholder="Special requests, etc." rows="2"></textarea></div>
+      <div class="form-status" id="formStatus"></div>
+      <button type="submit" class="btn-primary btn-submit" id="submitBtn">Place Order</button>
+      <p class="form-note">We'll text or email you to confirm within 24 hours. 🙌</p>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
